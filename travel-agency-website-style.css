@@ -631,7 +631,7 @@ margin-bottom:25px;
 
 @media (min-width: 900px) {
   .heading-stroke {
-    margin-top: 20px;
+    margin-top:10px;
     margin-bottom: 50px;
   }
 }
@@ -899,15 +899,28 @@ header h1 {
 .featured-card .meta { display: flex; justify-content: space-between; color: #fff; }
 
 @media (min-width: 900px) {
-   .featured-content:last-of-type .featured-destination {
+  
+  .popular-tours .featured-destination {
+    
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
+    
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    
+    gap: 25px;
+    
     max-width: 700px;
+    
     margin: 0 auto;
+    
+    overflow: visible;
+    
   }
   
-    .featured-content:last-of-type .featured-card {
+  
+  .popular-tours .featured-destination {
+  margin-top: 40px;
+}
+  .popular-tours .featured-card {
     
     width: 100%;
     
@@ -921,11 +934,13 @@ header h1 {
     
     margin: 0;
     
+    padding: 24px;
+    
     box-sizing: border-box;
- 
+    
+  }
+  
 }
-}
-
 .itinery-head {
   display:flex;
   align-items: center;
@@ -2124,24 +2139,25 @@ font-size: 12px;
 
   }
 
-  /* Second section – Our Most Popular Tours */
-  .popular-tours .featured-destination {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 25px;
-    width: 100%;
-    max-width: 700px;
-    margin: 0 auto;
-    overflow: visible;
-  }
-  
-  .popular-tours .featured-card {
-    width: 100%;
-    min-width: 0;
-    height: 400px;
-    min-height: 0;
-    flex: none;
-    margin: 0;
-    box-sizing: border-box;
-  }
+}
+
+/* Second section – Our Most Popular Tours */
+.popular-tours .featured-destination {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  overflow: visible;
+}
+
+.popular-tours .featured-card {
+  width: 100%;
+  min-width: 0;
+  height: 400px;
+  min-height: 0;
+  flex: none;
+  margin: 0;
+  box-sizing: border-box;
 }
