@@ -461,11 +461,12 @@ margin:0 auto;
 
 @media (min-width: 900px) {
   .featured-destination {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
+    display:grid;
+    grid-template-columns:repeat(3, minmax(0, 1fr));
+    width: 100%;
+    gap: 25px;
     overflow:visible;
-    max-width: 1200px;
+    max-width: 1000px;
 
 margin: 0 auto;
   }
@@ -476,10 +477,10 @@ margin: 0 auto;
   .africa-and-middle-east-tours-card,
   .dubai-india-tours-card,
   .china-tours-card {
-    flex: none;
+    flex:initial;
     width: 100%;
     min-width: 0;
-    height: 520px;   /* tall portrait tiles */
+    height: 400px;   /* tall portrait tiles */
     margin: 0;
   }
 }
