@@ -421,6 +421,7 @@ min-height: 320px;
 
 
 
+
 .featured-destination{
 display:flex;
 gap:25px;
@@ -445,20 +446,28 @@ overflow-x:auto;
 .south-america-card,
 .africa-and-middle-east-tours-card,
 .dubai-india-tours-card,
-.china-tours-card{
-height:400px;
-min-width:300px;
-flex:0 0 60%;
-display:flex;
-align-items:center;
-justify-content:center;
-background-repeat:no-repeat;
-background-size:cover;
-background-position:center;
-border-radius:12px;
-text-decoration:none;
-margin:0 auto;
+.china-tours-card {
+  height: 400px;
+  min-width: 300px;
+  flex: 0 0 60%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  text-decoration: none;
+  margin: 0 auto;
+}
 
+@media (min-width: 900px) {
+  .featured-destination {
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    overflow:visible;
+  }
 
   .destination-card,
   .asian-tours-card,
@@ -466,13 +475,13 @@ margin:0 auto;
   .africa-and-middle-east-tours-card,
   .dubai-india-tours-card,
   .china-tours-card {
-    flex:none;
+    flex: none;
     width: 100%;
     min-width: 0;
-    height: 300px;   /* tall portrait tiles */
+    height: 520px;   /* tall portrait tiles */
     margin: 0;
   }
-
+}
 
 .featured-destination a::before {
   background: linear-gradient(to top, rgba(0, 55, 70, 0.75), rgba(0, 55, 70, 0.15));
@@ -486,7 +495,6 @@ margin:0 auto;
 
 
 
-}
 
 
 .destination-card{
@@ -538,14 +546,47 @@ opacity:0;
 transition:opacity .4s;
 }
 
-.featured-destination a:hover::before,
-.featured-destination a.active::before{
-opacity:1; 
+.featured-destination a::before {
+  background: linear-gradient(to top, rgba(0, 55, 70, 0.75), rgba(0, 55, 70, 0.15));
+  opacity: 1;
 }
 
-.featured-destination a.active{
-box-shadow:0 12px 20px rgba(0,0,0,.25)
+.featured-destination a:hover::before {
+  background: rgba(0, 55, 70, 0.7);
 }
+
+
+
+
+
+.featured-card {
+  flex: 0 0 75%;
+  min-width: 300px;
+  min-height: 400px;
+  scroll-snap-align: start;
+  position:relative;
+  border-radius: 12px;
+  background-color: #2d4a2d;
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  flex-direction:column;
+  justify-content: flex-end;
+  padding: 24px;
+  overflow:hidden;
+  color: #fff;
+  text-decoration:none;
+  margin: 40px auto;
+}
+.featured-card::before {
+  content: "";
+  position:absolute;
+  inset: 0;
+  background:linear-gradient(to top, rgba(0,0,0,.6), transparent 50%);
+}
+.featured-card > * { position: relative; }
+.featured-card h3 { margin: 0 0 8px; font-size: 1.8rem; color: #fff; }
+.featured-card .meta { display: flex; justify-content: space-between; color: #fff; }
 
 
 .special-offer {
@@ -2118,24 +2159,3 @@ font-size: 12px;
 
 
 
-@media (min-width: 900px) {
-
-  /* First section */
-
-  .featured-content:first-of-type .featured-destination {
-
-    display: grid;
-
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-
-    gap: 20px;
-
-    max-width: 700px;
-
-    margin: 0 auto;
-
-    overflow:visible;
-
-  }
-
-}
