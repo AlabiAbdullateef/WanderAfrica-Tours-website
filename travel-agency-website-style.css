@@ -589,27 +589,29 @@ transition:opacity .4s;
 .featured-card .meta { display: flex; justify-content: space-between; color: #fff; }
 
 
-.featured-card::before {
-  z-index: 0;
-}
-
-.featured-card>* {
+.popular-tours .featured-card {
   position: relative;
-  z-index: 1;
+  overflow: hidden;
 }
 
-.featured-card::after {
+.popular-tours .featured-card::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: rgba(0, 55, 70, 0.7);
+  background: rgba(0, 55, 70, 0.7) !important;
   opacity: 0;
   transition: opacity 0.4s;
   z-index: 0;
+  pointer-events: none;
 }
 
-.featured-card:hover::after {
-  opacity: 1;
+.popular-tours .featured-card:hover::after {
+  opacity: 1 !important;
+}
+
+.popular-tours .featured-card>* {
+  position: relative;
+  z-index: 1;
 }
 
 /* Container: swipeable row (mobile + base) */
