@@ -2139,24 +2139,3 @@ font-size: 12px;
   }
 
 }
-
-/* Second section – Our Most Popular Tours */
-.popular-tours .featured-destination {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-  width: 100%;
-  max-width: 700px;
-  margin: 0 auto;
-  overflow: visible;
-}
-
-.popular-tours .featured-card {
-  width: 100%;
-  min-width: 0;
-  height: 400px;
-  min-height: 0;
-  flex: none;
-  margin: 0;
-  box-sizing:border-box;
-}
