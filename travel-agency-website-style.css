@@ -589,6 +589,29 @@ transition:opacity .4s;
 .featured-card .meta { display: flex; justify-content: space-between; color: #fff; }
 
 
+.featured-card::before {
+  z-index: 0;
+}
+
+.featured-card>* {
+  position: relative;
+  z-index: 1;
+}
+
+.featured-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 55, 70, 0.7);
+  opacity: 0;
+  transition: opacity 0.4s;
+  z-index: 0;
+}
+
+.featured-card:hover::after {
+  opacity: 1;
+}
+
 /* Container: swipeable row (mobile + base) */
 .popular-tours {
   display: flex;
