@@ -589,11 +589,54 @@ transition:opacity .4s;
 .featured-card .meta { display: flex; justify-content: space-between; color: #fff; }
 
 
-.special-offer {
+/* Container: swipeable row (mobile + base) */
+.popular-tours {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  gap: 25px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+/* Keeps the mobile look you had before (centered Verdana title) */
+.popular-tours h3 {
+  text-align: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Desktop: same row, taller cards, text bottom-left */
+@media (min-width: 900px) {
+  .popular-tours {
+    gap: 30px;
+    scroll-behavior:smooth;
+  }
+
+  .popular-tours .featured-card {
+    flex: 0 0 28%;      /* about 3 cards visible, 4th peeks in */
+    min-width: 0;
+    min-height: 480px;
+    margin: 0;
+    padding: 28px;
+  }
+
+  .popular-tours h3 {
+    text-align:left;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.8rem;
+  }
+
+  .popular-tours .featured-card .meta {
+    justify-content: flex-start;
+    gap: 20px;
+    font-size: 0.9rem;
+  }
+}
+
+
+.special-offer {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
   gap: 24px;
 }
 
